@@ -1,0 +1,13 @@
+context Manager
+
+with open('new.py','r') as file:
+    print(file.read())
+
+r+
+with open('new.py','r+') as file:
+    print(file.read())
+    file.seek(0)
+    file.write('N')
+
+    
+  
